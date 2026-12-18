@@ -1,0 +1,35 @@
+{
+  "id": "spectral-vision",
+  "title": "Spectral Vision — IR, Night Vision & UV",
+  "description": "Effect-controlled infrared, green night vision and ultraviolet simulation with spectrum-dependent token visibility. / ИК, зелёное ночное и УФ-зрение с видимостью токенов по спектру.",
+  "version": "[version]",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "authors": [
+    {
+      "name": "HoloLight17"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "license": "LICENSE",
+  "url": "https://github.com/spechurkin/spectral-vision",
+  "manifest": "https://github.com/spechurkin/spectral-vision/releases/latest/download/module.json",
+  "download": "https://github.com/spechurkin/spectral-vision/releases/download/[version]/module.zip"
+}

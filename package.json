@@ -1,0 +1,10 @@
+{
+  "name": "spectral-vision",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check scripts/main.js && node --check scripts/core.js && node --check scripts/vision.js && node --check scripts/statuses.js && node --check scripts/visibility.js"
+  }
+}

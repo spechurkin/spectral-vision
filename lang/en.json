@@ -1,0 +1,25 @@
+{
+  "SPECTRAL": {
+    "Infrared": "Infrared Vision",
+    "Green": "Infra-Green Night Vision",
+    "Ultraviolet": "Ultraviolet Vision",
+    "NoActor": "Select a token associated with an actor.",
+    "NoPermission": "You must own the actor to change its vision effects.",
+    "Visibility": {
+      "Label": "Visibility spectrum",
+      "Normal": "Normal — visible in every spectrum",
+      "Hint": "Only observers with the matching vision effect can see this token. Normal sight cannot see it. This does not change the token's own vision. A GM with no vision token selected sees all tokens.",
+      "GMOnly": "Only the GM can set a token's visibility spectrum."
+    },
+    "Settings": {
+      "infraredRange": "Infrared vision range",
+      "greenRange": "Infra-green night vision range",
+      "ultravioletRange": "Ultraviolet vision range",
+      "RangeHint": "Darkness vision radius in scene units. 0 adds no extra range. An effect may override this using flags.spectral-vision.range.",
+      "infraredPriority": "Infrared vision priority",
+      "greenPriority": "Infra-green night vision priority",
+      "ultravioletPriority": "Ultraviolet vision priority",
+      "PriorityHint": "Higher values take precedence when multiple vision modes are active. Equal values use effect priority, then infrared, green, ultraviolet."
+    }
+  }
+}
